@@ -5,183 +5,159 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: 🇩🇪 DE SS-48 | FREE-NODES, server: 202.50.253.36, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇫🇷 SS-FR-1615, server: 38.109.228.110, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇩🇪 DE SS-47 | FREE-NODES, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇩🇪 DE SS-56 | FREE-NODES, server: 202.50.253.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇷🇴 罗马尼亚, server: 188.208.48.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇳🇱 SS-NL-1452, server: 82.38.31.181, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true}
-  - {name: VLESS-AE-1, server: 95.174.68.188, port: 14430, type: vless, uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0, tls: false, servername: 95.174.68.188, network: ws, ws-opts: {path: /vless, headers: {Host: 95.174.68.188}}, udp: true}
-  - {name: SS-MD-1625, server: 158.173.196.73, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇧🇷 巴西 | BRA 3, server: 151.244.213.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇮🇷 伊朗 7, server: 151.244.213.61, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
-  - {name: 🇩🇪 DE SS-49 | FREE-NODES, server: 202.50.253.90, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: SS-8-1B, server: 93.177.115.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇨🇦 SS-CA-1625... 2, server: 178.93.212.198, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇬🇧 SS-GB-8004, server: 141.98.101.178, port: 443, type: ss, cipher: aes-128-gcm, password: shadowsocks, udp: true}
-  - {name: 🇩🇪 DE SS-50 | FREE-NODES, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: SS-3, server: 151.244.213.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: SS-1B, server: 158.173.18.209, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇺🇸 美国4| RIPAOJIEDIAN-1A, server: 188.208.49.15, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, udp: true}
-  - {name: SS-IL-1625, server: 79.176.255.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: SS-18, server: 82.38.31.216, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true}
-  - {name: 未知84, server: 178.93.212.222, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, udp: true}
-  - {name: 🇨🇦 SS-CA-1625... 3, server: 178.93.212.153, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇳🇱 SS-NL-1400, server: 178.83.185.156, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, udp: true}
+  - {name: 🇯🇵 SS-JP-1625... 17, server: 8.216.14.94, port: 5555, type: ss, cipher: aes-256-gcm, password: 123456, udp: true}
   - {name: 🇮🇷 伊朗 10, server: 151.244.213.52, port: 52014, type: vless, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, tls: true, flow: xtls-rprx-vision, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5" }, servername: cloudflare.com, client-fingerprint: random, network: tcp, udp: true}
-  - {name: 🇳🇱 SS-NL-1626, server: 217.217.212.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇯🇵 SS-JP-1625... 8, server: 8.216.15.30, port: 5555, type: ss, cipher: aes-256-gcm, password: 123456, udp: true}
-  - {name: 🇨🇦 SS-CA-1625... 1, server: 178.93.212.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇰🇷 VLESS-KR-1, server: 152.69.226.63, port: 25555, type: vless, uuid: 27c5483f-17f4-48ae-9a04-def53d88440d, tls: false, network: ws, ws-opts: {path: /}, udp: true}
-  - {name: SS-1A, server: 130.49.189.158, port: 43558, type: ss, cipher: chacha20-ietf-poly1305, password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=, udp: true}
-  - {name: VLESS-VN-1, server: 150.95.109.109, port: 2086, type: vless, uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b, tls: false, network: tcp, udp: true}
-  - {name: 🇸🇬 新加坡| RIPAOJIEDIAN 2, server: 91.124.168.6, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, udp: true}
-  - {name: 🇩🇪 DE SS-55 | FREE-NODES, server: 202.50.253.81, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇮🇷 伊朗, server: 151.244.213.24, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, udp: true}
-  - {name: 🇸🇬 SS-SG-1615, server: 149.88.106.74, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇩🇪 DE SS-51 | FREE-NODES, server: 202.50.253.63, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇳🇱 SS-NL-1452, server: 82.38.31.181, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true}
+  - {name: 🇳🇱 SS-NL-1452... 2, server: 82.38.31.207, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true}
+  - {name: 🇩🇪 DE SS-50 | FREE-NODES, server: 202.50.253.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 未知100, server: 178.93.212.222, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, udp: true}
+  - {name: SS-EE-1626, server: 158.173.197.18, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: SS-1A, server: 151.244.213.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
   - {name: SS-CZ-1625, server: 152.233.16.130, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇫🇷 SS-FR-1615, server: 38.109.228.110, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: SS-BR-1627... 1, server: 151.244.213.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: SS-IL-1625, server: 79.176.255.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
   - {name: 🇮🇸 SS-IS-1625... 1, server: 45.133.192.254, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: SS-11-1B, server: 149.88.107.47, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇷🇴 罗马尼亚, server: 188.208.48.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇨🇦 SS-CA-1625... 2, server: 178.93.212.198, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: SS-IT-1619, server: 202.50.253.36, port: 2999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇩🇪 SS-DE-1626... 1, server: 82.153.62.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇯🇵 SS-JP-1625... 9, server: 8.216.9.42, port: 5555, type: ss, cipher: aes-256-gcm, password: 123456, udp: true}
+  - {name: 未知37, server: 23.162.152.127, port: 1270, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇮🇷 伊朗-1B, server: 151.244.213.24, port: 11371, type: vmess, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, alterId: 0, cipher: auto, tls: true, servername: xmfhlpy.com, udp: true}
+  - {name: 🇳🇱 SS-NL-1400, server: 178.83.185.156, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: oZIoA69Q8yhcQV8ka3Pa3A, udp: true}
+  - {name: SS-1B, server: 158.173.18.209, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: SS-11, server: 149.88.107.47, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: SS-CH-1626, server: 82.153.233.9, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇳🇱 SS-NL-1626, server: 217.217.212.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇯🇵 SS-JP-1625... 19, server: 47.74.18.249, port: 5555, type: ss, cipher: aes-256-gcm, password: 123456, udp: true}
+  - {name: SS-SE-1626... 1, server: 151.247.88.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: SS-18, server: 82.38.31.216, port: 8080, type: ss, cipher: chacha20-ietf-poly1305, password: k1dBOmOB4oqi7Ump37a1bQ, udp: true}
+  - {name: 🇨🇦 SS-CA-1625... 1, server: 178.93.212.27, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: SS-MD-1625, server: 158.173.196.73, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: 🇩🇪 DE SS-47 | FREE-NODES, server: 202.50.253.45, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
   - {name: SS-MD-1626, server: 158.173.196.82, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇩🇪 DE SS-52 | FREE-NODES, server: 202.50.253.54, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
-  - {name: 🇩🇪 DE SS-54 | FREE-NODES, server: 202.50.253.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
+  - {name: SS-8, server: 93.177.115.99, port: 19999, type: ss, cipher: aes-256-gcm, password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp: true}
 proxy-groups:
   - name: 🔰 节点选择
     type: select
     proxies:
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇩🇪 DE SS-48 | FREE-NODES
-      - 🇫🇷 SS-FR-1615
-      - 🇩🇪 DE SS-47 | FREE-NODES
-      - 🇩🇪 DE SS-56 | FREE-NODES
-      - 🇷🇴 罗马尼亚
-      - 🇳🇱 SS-NL-1452
-      - VLESS-AE-1
-      - SS-MD-1625
-      - 🇧🇷 巴西 | BRA 3
-      - 🇮🇷 伊朗 7
-      - 🇩🇪 DE SS-49 | FREE-NODES
-      - SS-8-1B
-      - 🇨🇦 SS-CA-1625... 2
-      - 🇬🇧 SS-GB-8004
-      - 🇩🇪 DE SS-50 | FREE-NODES
-      - SS-3
-      - SS-1B
-      - 🇺🇸 美国4| RIPAOJIEDIAN-1A
-      - SS-IL-1625
-      - SS-18
-      - 未知84
-      - 🇨🇦 SS-CA-1625... 3
-      - 🇳🇱 SS-NL-1400
+      - 🇯🇵 SS-JP-1625... 17
       - 🇮🇷 伊朗 10
-      - 🇳🇱 SS-NL-1626
-      - 🇯🇵 SS-JP-1625... 8
-      - 🇨🇦 SS-CA-1625... 1
-      - 🇰🇷 VLESS-KR-1
+      - 🇩🇪 DE SS-51 | FREE-NODES
+      - 🇳🇱 SS-NL-1452
+      - 🇳🇱 SS-NL-1452... 2
+      - 🇩🇪 DE SS-50 | FREE-NODES
+      - 未知100
+      - SS-EE-1626
       - SS-1A
-      - VLESS-VN-1
-      - 🇸🇬 新加坡| RIPAOJIEDIAN 2
-      - 🇩🇪 DE SS-55 | FREE-NODES
-      - 🇮🇷 伊朗
-      - 🇸🇬 SS-SG-1615
       - SS-CZ-1625
+      - 🇫🇷 SS-FR-1615
+      - SS-BR-1627... 1
+      - SS-IL-1625
       - 🇮🇸 SS-IS-1625... 1
-      - SS-11-1B
+      - 🇷🇴 罗马尼亚
+      - 🇨🇦 SS-CA-1625... 2
+      - SS-IT-1619
+      - 🇩🇪 SS-DE-1626... 1
+      - 🇯🇵 SS-JP-1625... 9
+      - 未知37
+      - 🇮🇷 伊朗-1B
+      - 🇳🇱 SS-NL-1400
+      - SS-1B
+      - SS-11
+      - SS-CH-1626
+      - 🇳🇱 SS-NL-1626
+      - 🇯🇵 SS-JP-1625... 19
+      - SS-SE-1626... 1
+      - SS-18
+      - 🇨🇦 SS-CA-1625... 1
+      - SS-MD-1625
+      - 🇩🇪 DE SS-47 | FREE-NODES
       - SS-MD-1626
-      - 🇩🇪 DE SS-52 | FREE-NODES
-      - 🇩🇪 DE SS-54 | FREE-NODES
+      - SS-8
   - name: ♻️ 自动选择
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 300
     proxies:
-      - 🇩🇪 DE SS-48 | FREE-NODES
-      - 🇫🇷 SS-FR-1615
-      - 🇩🇪 DE SS-47 | FREE-NODES
-      - 🇩🇪 DE SS-56 | FREE-NODES
-      - 🇷🇴 罗马尼亚
-      - 🇳🇱 SS-NL-1452
-      - VLESS-AE-1
-      - SS-MD-1625
-      - 🇧🇷 巴西 | BRA 3
-      - 🇮🇷 伊朗 7
-      - 🇩🇪 DE SS-49 | FREE-NODES
-      - SS-8-1B
-      - 🇨🇦 SS-CA-1625... 2
-      - 🇬🇧 SS-GB-8004
-      - 🇩🇪 DE SS-50 | FREE-NODES
-      - SS-3
-      - SS-1B
-      - 🇺🇸 美国4| RIPAOJIEDIAN-1A
-      - SS-IL-1625
-      - SS-18
-      - 未知84
-      - 🇨🇦 SS-CA-1625... 3
-      - 🇳🇱 SS-NL-1400
+      - 🇯🇵 SS-JP-1625... 17
       - 🇮🇷 伊朗 10
-      - 🇳🇱 SS-NL-1626
-      - 🇯🇵 SS-JP-1625... 8
-      - 🇨🇦 SS-CA-1625... 1
-      - 🇰🇷 VLESS-KR-1
+      - 🇩🇪 DE SS-51 | FREE-NODES
+      - 🇳🇱 SS-NL-1452
+      - 🇳🇱 SS-NL-1452... 2
+      - 🇩🇪 DE SS-50 | FREE-NODES
+      - 未知100
+      - SS-EE-1626
       - SS-1A
-      - VLESS-VN-1
-      - 🇸🇬 新加坡| RIPAOJIEDIAN 2
-      - 🇩🇪 DE SS-55 | FREE-NODES
-      - 🇮🇷 伊朗
-      - 🇸🇬 SS-SG-1615
       - SS-CZ-1625
+      - 🇫🇷 SS-FR-1615
+      - SS-BR-1627... 1
+      - SS-IL-1625
       - 🇮🇸 SS-IS-1625... 1
-      - SS-11-1B
+      - 🇷🇴 罗马尼亚
+      - 🇨🇦 SS-CA-1625... 2
+      - SS-IT-1619
+      - 🇩🇪 SS-DE-1626... 1
+      - 🇯🇵 SS-JP-1625... 9
+      - 未知37
+      - 🇮🇷 伊朗-1B
+      - 🇳🇱 SS-NL-1400
+      - SS-1B
+      - SS-11
+      - SS-CH-1626
+      - 🇳🇱 SS-NL-1626
+      - 🇯🇵 SS-JP-1625... 19
+      - SS-SE-1626... 1
+      - SS-18
+      - 🇨🇦 SS-CA-1625... 1
+      - SS-MD-1625
+      - 🇩🇪 DE SS-47 | FREE-NODES
       - SS-MD-1626
-      - 🇩🇪 DE SS-52 | FREE-NODES
-      - 🇩🇪 DE SS-54 | FREE-NODES
+      - SS-8
   - name: 🎥 NETFLIX
     type: select
     proxies:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇩🇪 DE SS-48 | FREE-NODES
-      - 🇫🇷 SS-FR-1615
-      - 🇩🇪 DE SS-47 | FREE-NODES
-      - 🇩🇪 DE SS-56 | FREE-NODES
-      - 🇷🇴 罗马尼亚
-      - 🇳🇱 SS-NL-1452
-      - VLESS-AE-1
-      - SS-MD-1625
-      - 🇧🇷 巴西 | BRA 3
-      - 🇮🇷 伊朗 7
-      - 🇩🇪 DE SS-49 | FREE-NODES
-      - SS-8-1B
-      - 🇨🇦 SS-CA-1625... 2
-      - 🇬🇧 SS-GB-8004
-      - 🇩🇪 DE SS-50 | FREE-NODES
-      - SS-3
-      - SS-1B
-      - 🇺🇸 美国4| RIPAOJIEDIAN-1A
-      - SS-IL-1625
-      - SS-18
-      - 未知84
-      - 🇨🇦 SS-CA-1625... 3
-      - 🇳🇱 SS-NL-1400
+      - 🇯🇵 SS-JP-1625... 17
       - 🇮🇷 伊朗 10
-      - 🇳🇱 SS-NL-1626
-      - 🇯🇵 SS-JP-1625... 8
-      - 🇨🇦 SS-CA-1625... 1
-      - 🇰🇷 VLESS-KR-1
+      - 🇩🇪 DE SS-51 | FREE-NODES
+      - 🇳🇱 SS-NL-1452
+      - 🇳🇱 SS-NL-1452... 2
+      - 🇩🇪 DE SS-50 | FREE-NODES
+      - 未知100
+      - SS-EE-1626
       - SS-1A
-      - VLESS-VN-1
-      - 🇸🇬 新加坡| RIPAOJIEDIAN 2
-      - 🇩🇪 DE SS-55 | FREE-NODES
-      - 🇮🇷 伊朗
-      - 🇸🇬 SS-SG-1615
       - SS-CZ-1625
+      - 🇫🇷 SS-FR-1615
+      - SS-BR-1627... 1
+      - SS-IL-1625
       - 🇮🇸 SS-IS-1625... 1
-      - SS-11-1B
+      - 🇷🇴 罗马尼亚
+      - 🇨🇦 SS-CA-1625... 2
+      - SS-IT-1619
+      - 🇩🇪 SS-DE-1626... 1
+      - 🇯🇵 SS-JP-1625... 9
+      - 未知37
+      - 🇮🇷 伊朗-1B
+      - 🇳🇱 SS-NL-1400
+      - SS-1B
+      - SS-11
+      - SS-CH-1626
+      - 🇳🇱 SS-NL-1626
+      - 🇯🇵 SS-JP-1625... 19
+      - SS-SE-1626... 1
+      - SS-18
+      - 🇨🇦 SS-CA-1625... 1
+      - SS-MD-1625
+      - 🇩🇪 DE SS-47 | FREE-NODES
       - SS-MD-1626
-      - 🇩🇪 DE SS-52 | FREE-NODES
-      - 🇩🇪 DE SS-54 | FREE-NODES
+      - SS-8
   - name: ⛔️ 广告拦截
     type: select
     proxies:
@@ -200,46 +176,40 @@ proxy-groups:
       - 🔰 节点选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇩🇪 DE SS-48 | FREE-NODES
-      - 🇫🇷 SS-FR-1615
-      - 🇩🇪 DE SS-47 | FREE-NODES
-      - 🇩🇪 DE SS-56 | FREE-NODES
-      - 🇷🇴 罗马尼亚
-      - 🇳🇱 SS-NL-1452
-      - VLESS-AE-1
-      - SS-MD-1625
-      - 🇧🇷 巴西 | BRA 3
-      - 🇮🇷 伊朗 7
-      - 🇩🇪 DE SS-49 | FREE-NODES
-      - SS-8-1B
-      - 🇨🇦 SS-CA-1625... 2
-      - 🇬🇧 SS-GB-8004
-      - 🇩🇪 DE SS-50 | FREE-NODES
-      - SS-3
-      - SS-1B
-      - 🇺🇸 美国4| RIPAOJIEDIAN-1A
-      - SS-IL-1625
-      - SS-18
-      - 未知84
-      - 🇨🇦 SS-CA-1625... 3
-      - 🇳🇱 SS-NL-1400
+      - 🇯🇵 SS-JP-1625... 17
       - 🇮🇷 伊朗 10
-      - 🇳🇱 SS-NL-1626
-      - 🇯🇵 SS-JP-1625... 8
-      - 🇨🇦 SS-CA-1625... 1
-      - 🇰🇷 VLESS-KR-1
+      - 🇩🇪 DE SS-51 | FREE-NODES
+      - 🇳🇱 SS-NL-1452
+      - 🇳🇱 SS-NL-1452... 2
+      - 🇩🇪 DE SS-50 | FREE-NODES
+      - 未知100
+      - SS-EE-1626
       - SS-1A
-      - VLESS-VN-1
-      - 🇸🇬 新加坡| RIPAOJIEDIAN 2
-      - 🇩🇪 DE SS-55 | FREE-NODES
-      - 🇮🇷 伊朗
-      - 🇸🇬 SS-SG-1615
       - SS-CZ-1625
+      - 🇫🇷 SS-FR-1615
+      - SS-BR-1627... 1
+      - SS-IL-1625
       - 🇮🇸 SS-IS-1625... 1
-      - SS-11-1B
+      - 🇷🇴 罗马尼亚
+      - 🇨🇦 SS-CA-1625... 2
+      - SS-IT-1619
+      - 🇩🇪 SS-DE-1626... 1
+      - 🇯🇵 SS-JP-1625... 9
+      - 未知37
+      - 🇮🇷 伊朗-1B
+      - 🇳🇱 SS-NL-1400
+      - SS-1B
+      - SS-11
+      - SS-CH-1626
+      - 🇳🇱 SS-NL-1626
+      - 🇯🇵 SS-JP-1625... 19
+      - SS-SE-1626... 1
+      - SS-18
+      - 🇨🇦 SS-CA-1625... 1
+      - SS-MD-1625
+      - 🇩🇪 DE SS-47 | FREE-NODES
       - SS-MD-1626
-      - 🇩🇪 DE SS-52 | FREE-NODES
-      - 🇩🇪 DE SS-54 | FREE-NODES
+      - SS-8
   - name: 🌏 国内媒体
     type: select
     proxies:
@@ -250,137 +220,119 @@ proxy-groups:
     proxies:
       - 🎯 全球直连
       - 🔰 节点选择
-      - 🇩🇪 DE SS-48 | FREE-NODES
-      - 🇫🇷 SS-FR-1615
-      - 🇩🇪 DE SS-47 | FREE-NODES
-      - 🇩🇪 DE SS-56 | FREE-NODES
-      - 🇷🇴 罗马尼亚
-      - 🇳🇱 SS-NL-1452
-      - VLESS-AE-1
-      - SS-MD-1625
-      - 🇧🇷 巴西 | BRA 3
-      - 🇮🇷 伊朗 7
-      - 🇩🇪 DE SS-49 | FREE-NODES
-      - SS-8-1B
-      - 🇨🇦 SS-CA-1625... 2
-      - 🇬🇧 SS-GB-8004
-      - 🇩🇪 DE SS-50 | FREE-NODES
-      - SS-3
-      - SS-1B
-      - 🇺🇸 美国4| RIPAOJIEDIAN-1A
-      - SS-IL-1625
-      - SS-18
-      - 未知84
-      - 🇨🇦 SS-CA-1625... 3
-      - 🇳🇱 SS-NL-1400
+      - 🇯🇵 SS-JP-1625... 17
       - 🇮🇷 伊朗 10
-      - 🇳🇱 SS-NL-1626
-      - 🇯🇵 SS-JP-1625... 8
-      - 🇨🇦 SS-CA-1625... 1
-      - 🇰🇷 VLESS-KR-1
+      - 🇩🇪 DE SS-51 | FREE-NODES
+      - 🇳🇱 SS-NL-1452
+      - 🇳🇱 SS-NL-1452... 2
+      - 🇩🇪 DE SS-50 | FREE-NODES
+      - 未知100
+      - SS-EE-1626
       - SS-1A
-      - VLESS-VN-1
-      - 🇸🇬 新加坡| RIPAOJIEDIAN 2
-      - 🇩🇪 DE SS-55 | FREE-NODES
-      - 🇮🇷 伊朗
-      - 🇸🇬 SS-SG-1615
       - SS-CZ-1625
+      - 🇫🇷 SS-FR-1615
+      - SS-BR-1627... 1
+      - SS-IL-1625
       - 🇮🇸 SS-IS-1625... 1
-      - SS-11-1B
+      - 🇷🇴 罗马尼亚
+      - 🇨🇦 SS-CA-1625... 2
+      - SS-IT-1619
+      - 🇩🇪 SS-DE-1626... 1
+      - 🇯🇵 SS-JP-1625... 9
+      - 未知37
+      - 🇮🇷 伊朗-1B
+      - 🇳🇱 SS-NL-1400
+      - SS-1B
+      - SS-11
+      - SS-CH-1626
+      - 🇳🇱 SS-NL-1626
+      - 🇯🇵 SS-JP-1625... 19
+      - SS-SE-1626... 1
+      - SS-18
+      - 🇨🇦 SS-CA-1625... 1
+      - SS-MD-1625
+      - 🇩🇪 DE SS-47 | FREE-NODES
       - SS-MD-1626
-      - 🇩🇪 DE SS-52 | FREE-NODES
-      - 🇩🇪 DE SS-54 | FREE-NODES
+      - SS-8
   - name: 📲 电报信息
     type: select
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
-      - 🇩🇪 DE SS-48 | FREE-NODES
-      - 🇫🇷 SS-FR-1615
-      - 🇩🇪 DE SS-47 | FREE-NODES
-      - 🇩🇪 DE SS-56 | FREE-NODES
-      - 🇷🇴 罗马尼亚
-      - 🇳🇱 SS-NL-1452
-      - VLESS-AE-1
-      - SS-MD-1625
-      - 🇧🇷 巴西 | BRA 3
-      - 🇮🇷 伊朗 7
-      - 🇩🇪 DE SS-49 | FREE-NODES
-      - SS-8-1B
-      - 🇨🇦 SS-CA-1625... 2
-      - 🇬🇧 SS-GB-8004
-      - 🇩🇪 DE SS-50 | FREE-NODES
-      - SS-3
-      - SS-1B
-      - 🇺🇸 美国4| RIPAOJIEDIAN-1A
-      - SS-IL-1625
-      - SS-18
-      - 未知84
-      - 🇨🇦 SS-CA-1625... 3
-      - 🇳🇱 SS-NL-1400
+      - 🇯🇵 SS-JP-1625... 17
       - 🇮🇷 伊朗 10
-      - 🇳🇱 SS-NL-1626
-      - 🇯🇵 SS-JP-1625... 8
-      - 🇨🇦 SS-CA-1625... 1
-      - 🇰🇷 VLESS-KR-1
+      - 🇩🇪 DE SS-51 | FREE-NODES
+      - 🇳🇱 SS-NL-1452
+      - 🇳🇱 SS-NL-1452... 2
+      - 🇩🇪 DE SS-50 | FREE-NODES
+      - 未知100
+      - SS-EE-1626
       - SS-1A
-      - VLESS-VN-1
-      - 🇸🇬 新加坡| RIPAOJIEDIAN 2
-      - 🇩🇪 DE SS-55 | FREE-NODES
-      - 🇮🇷 伊朗
-      - 🇸🇬 SS-SG-1615
       - SS-CZ-1625
+      - 🇫🇷 SS-FR-1615
+      - SS-BR-1627... 1
+      - SS-IL-1625
       - 🇮🇸 SS-IS-1625... 1
-      - SS-11-1B
+      - 🇷🇴 罗马尼亚
+      - 🇨🇦 SS-CA-1625... 2
+      - SS-IT-1619
+      - 🇩🇪 SS-DE-1626... 1
+      - 🇯🇵 SS-JP-1625... 9
+      - 未知37
+      - 🇮🇷 伊朗-1B
+      - 🇳🇱 SS-NL-1400
+      - SS-1B
+      - SS-11
+      - SS-CH-1626
+      - 🇳🇱 SS-NL-1626
+      - 🇯🇵 SS-JP-1625... 19
+      - SS-SE-1626... 1
+      - SS-18
+      - 🇨🇦 SS-CA-1625... 1
+      - SS-MD-1625
+      - 🇩🇪 DE SS-47 | FREE-NODES
       - SS-MD-1626
-      - 🇩🇪 DE SS-52 | FREE-NODES
-      - 🇩🇪 DE SS-54 | FREE-NODES
+      - SS-8
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - 🇩🇪 DE SS-48 | FREE-NODES
-      - 🇫🇷 SS-FR-1615
-      - 🇩🇪 DE SS-47 | FREE-NODES
-      - 🇩🇪 DE SS-56 | FREE-NODES
-      - 🇷🇴 罗马尼亚
-      - 🇳🇱 SS-NL-1452
-      - VLESS-AE-1
-      - SS-MD-1625
-      - 🇧🇷 巴西 | BRA 3
-      - 🇮🇷 伊朗 7
-      - 🇩🇪 DE SS-49 | FREE-NODES
-      - SS-8-1B
-      - 🇨🇦 SS-CA-1625... 2
-      - 🇬🇧 SS-GB-8004
-      - 🇩🇪 DE SS-50 | FREE-NODES
-      - SS-3
-      - SS-1B
-      - 🇺🇸 美国4| RIPAOJIEDIAN-1A
-      - SS-IL-1625
-      - SS-18
-      - 未知84
-      - 🇨🇦 SS-CA-1625... 3
-      - 🇳🇱 SS-NL-1400
+      - 🇯🇵 SS-JP-1625... 17
       - 🇮🇷 伊朗 10
-      - 🇳🇱 SS-NL-1626
-      - 🇯🇵 SS-JP-1625... 8
-      - 🇨🇦 SS-CA-1625... 1
-      - 🇰🇷 VLESS-KR-1
+      - 🇩🇪 DE SS-51 | FREE-NODES
+      - 🇳🇱 SS-NL-1452
+      - 🇳🇱 SS-NL-1452... 2
+      - 🇩🇪 DE SS-50 | FREE-NODES
+      - 未知100
+      - SS-EE-1626
       - SS-1A
-      - VLESS-VN-1
-      - 🇸🇬 新加坡| RIPAOJIEDIAN 2
-      - 🇩🇪 DE SS-55 | FREE-NODES
-      - 🇮🇷 伊朗
-      - 🇸🇬 SS-SG-1615
       - SS-CZ-1625
+      - 🇫🇷 SS-FR-1615
+      - SS-BR-1627... 1
+      - SS-IL-1625
       - 🇮🇸 SS-IS-1625... 1
-      - SS-11-1B
+      - 🇷🇴 罗马尼亚
+      - 🇨🇦 SS-CA-1625... 2
+      - SS-IT-1619
+      - 🇩🇪 SS-DE-1626... 1
+      - 🇯🇵 SS-JP-1625... 9
+      - 未知37
+      - 🇮🇷 伊朗-1B
+      - 🇳🇱 SS-NL-1400
+      - SS-1B
+      - SS-11
+      - SS-CH-1626
+      - 🇳🇱 SS-NL-1626
+      - 🇯🇵 SS-JP-1625... 19
+      - SS-SE-1626... 1
+      - SS-18
+      - 🇨🇦 SS-CA-1625... 1
+      - SS-MD-1625
+      - 🇩🇪 DE SS-47 | FREE-NODES
       - SS-MD-1626
-      - 🇩🇪 DE SS-52 | FREE-NODES
-      - 🇩🇪 DE SS-54 | FREE-NODES
+      - SS-8
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -396,46 +348,40 @@ proxy-groups:
       - 🔰 节点选择
       - 🎯 全球直连
       - ♻️ 自动选择
-      - 🇩🇪 DE SS-48 | FREE-NODES
-      - 🇫🇷 SS-FR-1615
-      - 🇩🇪 DE SS-47 | FREE-NODES
-      - 🇩🇪 DE SS-56 | FREE-NODES
-      - 🇷🇴 罗马尼亚
-      - 🇳🇱 SS-NL-1452
-      - VLESS-AE-1
-      - SS-MD-1625
-      - 🇧🇷 巴西 | BRA 3
-      - 🇮🇷 伊朗 7
-      - 🇩🇪 DE SS-49 | FREE-NODES
-      - SS-8-1B
-      - 🇨🇦 SS-CA-1625... 2
-      - 🇬🇧 SS-GB-8004
-      - 🇩🇪 DE SS-50 | FREE-NODES
-      - SS-3
-      - SS-1B
-      - 🇺🇸 美国4| RIPAOJIEDIAN-1A
-      - SS-IL-1625
-      - SS-18
-      - 未知84
-      - 🇨🇦 SS-CA-1625... 3
-      - 🇳🇱 SS-NL-1400
+      - 🇯🇵 SS-JP-1625... 17
       - 🇮🇷 伊朗 10
-      - 🇳🇱 SS-NL-1626
-      - 🇯🇵 SS-JP-1625... 8
-      - 🇨🇦 SS-CA-1625... 1
-      - 🇰🇷 VLESS-KR-1
+      - 🇩🇪 DE SS-51 | FREE-NODES
+      - 🇳🇱 SS-NL-1452
+      - 🇳🇱 SS-NL-1452... 2
+      - 🇩🇪 DE SS-50 | FREE-NODES
+      - 未知100
+      - SS-EE-1626
       - SS-1A
-      - VLESS-VN-1
-      - 🇸🇬 新加坡| RIPAOJIEDIAN 2
-      - 🇩🇪 DE SS-55 | FREE-NODES
-      - 🇮🇷 伊朗
-      - 🇸🇬 SS-SG-1615
       - SS-CZ-1625
+      - 🇫🇷 SS-FR-1615
+      - SS-BR-1627... 1
+      - SS-IL-1625
       - 🇮🇸 SS-IS-1625... 1
-      - SS-11-1B
+      - 🇷🇴 罗马尼亚
+      - 🇨🇦 SS-CA-1625... 2
+      - SS-IT-1619
+      - 🇩🇪 SS-DE-1626... 1
+      - 🇯🇵 SS-JP-1625... 9
+      - 未知37
+      - 🇮🇷 伊朗-1B
+      - 🇳🇱 SS-NL-1400
+      - SS-1B
+      - SS-11
+      - SS-CH-1626
+      - 🇳🇱 SS-NL-1626
+      - 🇯🇵 SS-JP-1625... 19
+      - SS-SE-1626... 1
+      - SS-18
+      - 🇨🇦 SS-CA-1625... 1
+      - SS-MD-1625
+      - 🇩🇪 DE SS-47 | FREE-NODES
       - SS-MD-1626
-      - 🇩🇪 DE SS-52 | FREE-NODES
-      - 🇩🇪 DE SS-54 | FREE-NODES
+      - SS-8
 rules:
   - DOMAIN-SUFFIX,local,🎯 全球直连
   - IP-CIDR,192.168.0.0/16,🎯 全球直连,no-resolve
